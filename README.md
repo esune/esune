@@ -1,23 +1,31 @@
-### Hi, this is Emiliano 👋
+## Emiliano Suñé
+**Engineering Leadership & Platform Architecture**
 
-----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emilianosune/)
+[![Linux Foundation OSS](https://img.shields.io/badge/Linux_Foundation-Digital_Credential_Frameworks-003778?style=flat-square&logo=linuxfoundation&logoColor=white)](https://github.com/digital-credential-frameworks)
+![Location](https://img.shields.io/badge/Victoria%2C_BC-Canada-4B5563?style=flat-square)
 
-![Emiliano's github stats](https://github-stats-extended.vercel.app/api?username=esune&show_icons=true?theme=gotham)
+> *Working where protocol meets product—translating complex security, identity, and cloud-native standards into clean APIs, SDKs, and platforms that teams actually adopt.*
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=esune&layout=compact)](https://github.com/esune)
+Hands-on architect and engineering leader focused on **security & identity platforms, cloud-native infrastructure, and developer experience**. Polyglot generalist and stack-agnostic by design—comfortable switching gears quickly across backend services, frontend/mobile, cloud infrastructure, and observability depending on the problem.
 
+---
 
-<!--
-**esune/esune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧭 Current Focus
+* **Platform Architecture & DX:** Leading the 0-to-1 architecture of [`digital-trust-common-service`](https://github.com/bcgov/digital-trust-common-service) — a multi-tenant, format-agnostic credential abstraction platform.
+* **Open-Source Stewardship:** Maintainer in the **Linux Foundation's** [`digital-credential-frameworks`](https://github.com/digital-credential-frameworks) ecosystem ([`acapy`](https://github.com/digital-credential-frameworks/acapy), [`acapy-vc-authn-oidc`](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc), [`helm-charts`](https://github.com/digital-credential-frameworks/helm-charts)).
+* **Cloud-Native & Engineering Workflows:** Kubernetes/OpenShift, GitOps (ArgoCD, Helm, GitHub Actions), observability (Grafana LGTM / OpenTelemetry), and pragmatic AI-assisted SDLC workflows.
 
-Here are some ideas to get you started:
+### 🛠️ Selected Work
+| Project | Role | What It Solves |
+| :--- | :--- | :--- |
+| **[digital-credential-frameworks/acapy](https://github.com/digital-credential-frameworks/acapy)** | `Maintainer` | Core open-source agent framework for decentralized identity & verifiable credentials. |
+| **[digital-credential-frameworks/acapy-vc-authn-oidc](https://github.com/digital-credential-frameworks/acapy-vc-authn-oidc)** | `Maintainer` | Bridges verifiable credentials with standard OIDC/OAuth 2.0 enterprise authentication flows. |
+| **[bcgov/digital-trust-common-service](https://github.com/bcgov/digital-trust-common-service)** | `Lead Architect` | Multi-tenant, format-agnostic gateway normalizing SD-JWT, W3C VC, and mDL workflows behind a single API. |
+| **[digital-credential-frameworks/helm-charts](https://github.com/digital-credential-frameworks/helm-charts)** | `Maintainer` | Production-grade Kubernetes Helm charts and automated CI/CD validation for Linux Foundation identity services. |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Recent Technical Range:** `TypeScript / Node.js` · `Python` · `.NET` · `Kubernetes / OpenShift` · `ArgoCD & Helm` · `PostgreSQL` · `OpenTelemetry & Grafana` · `OIDC / OAuth 2.0`
+
+---
+
+<sub>*Off the clock: tinkering with mobile/hardware side projects, cars, and team sports.*</sub>
