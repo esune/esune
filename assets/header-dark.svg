@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Emiliano Suñé — Engineering Leadership &amp; Platform Architecture">
+  <defs>
+    <linearGradient id="bg-grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#161b22" />
+    </linearGradient>
+    <linearGradient id="fade-right-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161b22" stop-opacity="0" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.06" />
+    </linearGradient>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="179" rx="12" ry="12" />
+    </clipPath>
+  </defs>
+
+  <!-- Main Card Background & Subtle Border -->
+  <rect x="0.5" y="0.5" width="1199" height="179" rx="12" ry="12" fill="url(#bg-grad-dark)" stroke="#30363d" stroke-width="1" />
+
+  <!-- Right-Side Minimalist Architectural Node & Protocol Network Graphic -->
+  <g clip-path="url(#card-clip-dark)">
+    <!-- Soft right-edge atmospheric wash -->
+    <rect x="760" y="0" width="440" height="180" fill="url(#fade-right-dark)" />
+
+    <!-- Subtle architectural grid dots -->
+    <g fill="#8b949e" opacity="0.16">
+      <circle cx="860" cy="36" r="1.5" /><circle cx="900" cy="36" r="1.5" /><circle cx="940" cy="36" r="1.5" /><circle cx="980" cy="36" r="1.5" /><circle cx="1020" cy="36" r="1.5" /><circle cx="1060" cy="36" r="1.5" /><circle cx="1100" cy="36" r="1.5" /><circle cx="1140" cy="36" r="1.5" />
+      <circle cx="860" cy="72" r="1.5" /><circle cx="900" cy="72" r="1.5" /><circle cx="940" cy="72" r="1.5" /><circle cx="980" cy="72" r="1.5" /><circle cx="1020" cy="72" r="1.5" /><circle cx="1060" cy="72" r="1.5" /><circle cx="1100" cy="72" r="1.5" /><circle cx="1140" cy="72" r="1.5" />
+      <circle cx="860" cy="108" r="1.5" /><circle cx="900" cy="108" r="1.5" /><circle cx="940" cy="108" r="1.5" /><circle cx="980" cy="108" r="1.5" /><circle cx="1020" cy="108" r="1.5" /><circle cx="1060" cy="108" r="1.5" /><circle cx="1100" cy="108" r="1.5" /><circle cx="1140" cy="108" r="1.5" />
+      <circle cx="860" cy="144" r="1.5" /><circle cx="900" cy="144" r="1.5" /><circle cx="940" cy="144" r="1.5" /><circle cx="980" cy="144" r="1.5" /><circle cx="1020" cy="144" r="1.5" /><circle cx="1060" cy="144" r="1.5" /><circle cx="1100" cy="144" r="1.5" /><circle cx="1140" cy="144" r="1.5" />
+    </g>
+
+    <!-- Concentric Geometric Trust Boundary Rings -->
+    <g fill="none" stroke="#58a6ff" opacity="0.14">
+      <circle cx="1045" cy="90" r="118" stroke-width="1" stroke-dasharray="4 6" />
+      <circle cx="1045" cy="90" r="78" stroke-width="1" />
+      <circle cx="1045" cy="90" r="40" stroke-width="1" stroke-dasharray="2 4" />
+    </g>
+
+    <!-- Thin Protocol Connecting Lines -->
+    <g stroke="#58a6ff" stroke-width="1" opacity="0.18">
+      <line x1="928" y1="54" x2="1045" y2="90" />
+      <line x1="968" y1="138" x2="1045" y2="90" />
+      <line x1="1045" y1="90" x2="1128" y2="46" />
+      <line x1="1045" y1="90" x2="1144" y2="128" />
+      <line x1="928" y1="54" x2="968" y2="138" />
+      <line x1="1128" y1="46" x2="1144" y2="128" />
+      <line x1="874" y1="98" x2="928" y2="54" />
+      <line x1="874" y1="98" x2="968" y2="138" />
+    </g>
+
+    <!-- Architectural Nodes -->
+    <g>
+      <!-- Central Hub Node -->
+      <circle cx="1045" cy="90" r="5" fill="#58a6ff" opacity="0.45" />
+      <circle cx="1045" cy="90" r="10" fill="none" stroke="#58a6ff" stroke-width="1" opacity="0.3" />
+
+      <!-- Satellite Nodes -->
+      <circle cx="928" cy="54" r="3.5" fill="#58a6ff" opacity="0.35" />
+      <circle cx="968" cy="138" r="3.5" fill="#58a6ff" opacity="0.35" />
+      <circle cx="1128" cy="46" r="3.5" fill="#58a6ff" opacity="0.35" />
+      <circle cx="1144" cy="128" r="3.5" fill="#58a6ff" opacity="0.35" />
+      <circle cx="874" cy="98" r="2.5" fill="#8b949e" opacity="0.35" />
+    </g>
+  </g>
+
+  <!-- Left Vertical Accent Bar (4px wide, rounded) -->
+  <rect x="40" y="34" width="4" height="112" rx="2" ry="2" fill="#58a6ff" />
+
+  <!-- Typography Block -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Main Title -->
+    <text x="64" y="76" font-size="38" font-weight="700" fill="#f0f6fc" letter-spacing="-0.5">Emiliano Suñé</text>
+    <!-- Subtitle -->
+    <text x="64" y="109" font-size="18" font-weight="400" fill="#8b949e">Engineering Leadership &amp; Platform Architecture</text>
+  </g>
+
+  <!-- Subtle Bottom Monospace Tag -->
+  <text x="64" y="142" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#58a6ff" opacity="0.85" letter-spacing="2">SECURITY  ·  IDENTITY  ·  CLOUD-NATIVE OSS</text>
+</svg>
